@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ProcessReceiver/ProcessReceiver.csproj" />
+  <Project Path="ProcessSender/ProcessSender.csproj" />
+</Solution>
